@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Showcase / Internship Achievements</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <h1>Certificate Showcase / Internship Achievements</h1>
+        <p class="subtitle">A collection of successfully completed internships</p>
+        <button id="theme-toggle" aria-label="Toggle light/dark mode">🌙</button>
+    </header>
+    <section class="filter-section">
+        <select id="role-filter">
+            <option value="all">All Roles</option>
+            <option value="Web Development Intern">Web Development Intern</option>
+            <option value="Data Science Intern">Data Science Intern</option>
+            <option value="Marketing Intern">Marketing Intern</option>
+            <option value="Design Intern">Design Intern</option>
+        </select>
+        <select id="year-filter">
+            <option value="all">All Years</option>
+            <option value="2023">2023</option>
+            <option value="2024">2024</option>
+        </select>
+    </section>
+    <main>
+        <div class="gallery" id="certificate-gallery">
+            <!-- Cards will be rendered by JS -->
+        </div>
+    </main>
+    <button id="scroll-top" title="Scroll to top">↑</button>
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-img" alt="Certificate Full View">
+        <div id="modal-caption"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
